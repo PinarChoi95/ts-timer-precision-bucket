@@ -1,0 +1,17 @@
+{
+  "name": "ts-timer-precision-bucket",
+  "version": "0.1.0",
+  "description": "Sorts durations into time buckets for rolling window percentile stats.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "license": "BSD-3-Clause",
+  "dependencies": {}
+}
